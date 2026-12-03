@@ -111,3 +111,13 @@ footer{
     border-top: 1px solid rgba(255,255,255,0.12);
     background: var(--fondoHF);
 }
+.enlaceFoo{
+    font-family: sans-serif;
+    text-decoration: none;
+    color: var(--enlaceLetra);
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+.enlaceFoo:hover{
+    color: var(--enlaceLetraH);
+    text-decoration: underline;
+}

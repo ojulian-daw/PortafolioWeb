@@ -25,4 +25,10 @@
         grid-template-columns: 1fr;
 
     }
+    /* footer */
+    footer{
+        flex-direction: column;
+        margin-top: 2rem;
+        padding: 1.2rem 2.4rem;
+    }
 }
