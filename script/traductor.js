@@ -19,7 +19,7 @@ function espanolAingles() {
     document.getElementById("enlace2").textContent="Skills";
     btnTr.textContent="Translate";
     document.getElementById("parraf1").textContent="Web developer";
-    document.getElementById("tituloH2").textContent="I develop websites and web applications using my own code, with a focus on detail."
+    document.getElementById("tituloH2").textContent="Take a look at the websites I build using my own code, with attention to detail."
     document.getElementById("span1").textContent="View projects";
     document.getElementById("pTitle1").textContent="TECHNOLOGIES";
     document.getElementById("pTitle2").textContent="PROJECTS";
@@ -35,7 +35,7 @@ function inglesAespanol(){
     document.getElementById("enlace2").textContent="Habilidades";
     btnTr.textContent="Traducir";
     document.getElementById("parraf1").textContent="Desarrollador web";
-    document.getElementById("tituloH2").textContent="Desarrollo sitios web y aplicaciones web usando mi propio código, con un enfoque en el detalle."
+    document.getElementById("tituloH2").textContent="Echa un vistazo a los sitios webs que hago con código propio, con atención al detalle."
     document.getElementById("span1").textContent="Ver proyectos";
     document.getElementById("pTitle1").textContent="TECNOLOGÍAS";
     document.getElementById("pTitle2").textContent="PROYECTOS";
