@@ -39,7 +39,7 @@ function espanolAingles(){
 // de inglés a español
 function inglesAespanol(){
     document.getElementById("h1Proj").textContent="Mi portafolio";
-    document.getElementById("smaProj").textContent="demo";
+    document.getElementById("smaProj").textContent="Desarrollador web";
     document.getElementById("iniProj").textContent="Inicio";
     document.getElementById("habProj").textContent="Habilidades";
     btnTraducir.textContent="Traducir";
