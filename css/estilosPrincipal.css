@@ -80,8 +80,17 @@ header{
     text-decoration: underline;
     cursor: pointer;
 }
-main{
+.mt1{
     margin-top: 12px;
+}
+.mt2{
+    margin-top: 24px;
+}
+.mb1{
+    margin-bottom: 12px;
+}
+.mb2{
+    margin-bottom: 8px;
 }
 /* botón traducción */
 #btnTra, #btnTraP{
@@ -120,4 +129,11 @@ footer{
 .enlaceFoo:hover{
     color: var(--enlaceLetraH);
     text-decoration: underline;
+}
+.textoInfoh2{
+    color: var(--blancoLetra);
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    line-height: 1.1;
+    margin-top: 0.8rem;
+    margin-bottom: 0.6rem;
 }
